@@ -22,4 +22,4 @@ These are legacy status and should not show up on a properly configured ISE depl
 ISE received RADIUS accounting stop. Terminated session will be removed from the table after 15 minutes.
 
 * DISCONNECTED  
-Terminated session. Our own addition to the list. Works with Terminated.
+Terminated session. My own addition to the list. Synonymous with Terminated.
