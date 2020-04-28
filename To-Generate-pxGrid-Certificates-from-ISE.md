@@ -5,7 +5,8 @@ If you wish to mutual cert-based authentication:
 - Click on the Certificates tab
 - Fill in the form as follows:
     - I want to: **Generate a single certificate (without a certificate signing request)**
-        - Common Name (CN): {fill in any name}
+        - Common Name (CN): {preferably DNS-name}
+        - SAN: FQDN: {same as CN}
         - Certificate Download Format: **Certificate in Privacy Enhanced Electronic Mail (PEM) format, key in PKCS8 PEM format (including certificate chain)**
         - Certificate Password: {fill in a password}
         - Confirm Password: {fill in the same password as above}
