@@ -1,4 +1,3 @@
-# pxGrid 'state' attribute
 Cut from [here](https://community.cisco.com/t5/security-documents/tips-for-new-ise-administrators/ta-p/3891856#toc-hId-1916908000) at Cisco community page.
 
 While ISE Live Logs page provide events in real time, Live Sessions page can be used to view sessions that ISE is maintaining at given point in time. As noted in the ISE Live Logs section above, sessions are successful authentication event that ISE received RADIUS accounting Start for.  
